@@ -1,12 +1,12 @@
-name = "souelle-testing-pack"
+name = "soulelle-testing-pack"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4d10f1130150a54dfd201f7b2b27483258ece9a48ce972baa1a8c31498a944cd"
+hash = "b56633d29b593ffafba10f213afd302fb78379e154f53933c196f0a8859f21b9"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.268"
+neoforge = "21.1.269"

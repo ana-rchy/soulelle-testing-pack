@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "add-mods.py"
-hash = "c32e813fb04b2b86a45d94e183d50f7ffd472f1be2f5a1dc428fec671a2491d3"
-
-[[files]]
 file = "config/quark-common.toml"
 hash = "3b38670c58c2e5a5d5fa2b74d10b7c0f43e51945cfa21277459a249374765d7e"
 
