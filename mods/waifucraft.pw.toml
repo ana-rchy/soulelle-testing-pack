@@ -1,0 +1,13 @@
+name = "Waifucraft"
+filename = "waifucraft-3.1.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db54cddfa064acc9764cddb90311ecf197e5aa2b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10478861
+project-id = 618506
