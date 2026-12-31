@@ -59,6 +59,10 @@ hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
 
 [[files]]
+file = "mods/cataclysm_spellbooks-1.1.15-1.21.jar"
+hash = "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290"
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "02ce77be896d0f8de0a4df1afc2d077bdf759c1410f699db3b6566ff48878fda"
 metafile = true
@@ -165,7 +169,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
@@ -250,12 +254,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "df73c75604891c191a3ff94525f6aac9d99e306b12c318eaa1bf38cd74c7ed5d"
+hash = "ec9261502f4047b397ba58649a8511b6fcfed581414e78229d7c8e5506d08603"
 metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
+hash = "9af156766eeb3d128d9860e5cbd6c4d453c323d6c5158ae8f6b5fa970f459b38"
 metafile = true
 
 [[files]]
@@ -286,6 +290,16 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+metafile = true
+
+[[files]]
+file = "mods/lendercataclysm.pw.toml"
+hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "c27c2b642deba3609c6e5741ee6360cb8d760e5bf5b2595fd4fa01c01dc5f074"
 metafile = true
 
 [[files]]

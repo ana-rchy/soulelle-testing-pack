@@ -1,6 +1,7 @@
 name = "Iron's Lib"
 filename = "irons_lib-1.21.1-2.5.0.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar"
