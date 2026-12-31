@@ -30,7 +30,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+hash = "b6ded3d1fd7a2685f65ab5ffb8af22d79f44161344cd339952b4ef6a76cc935c"
 metafile = true
 
 [[files]]
@@ -45,7 +45,7 @@ metafile = true
 
 [[files]]
 file = "mods/botania-revived.pw.toml"
-hash = "73624ed3a3c18644f079c49c357685fbcc7f26d3a0b1f1b68dc5970dc6475fb9"
+hash = "fe63b266ae7ddac1961fea39df9e268e728b9d4d56367c402e8b281b5dfb7a39"
 metafile = true
 
 [[files]]
@@ -79,7 +79,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "6f3eff30e702ee9e35830f6cd050627d3e8128e8cca5ace0936f2d13fcdb6998"
+hash = "8929cbf47182fd771d08dce08d2fb7ea9bf372226e56b90486afc700f89f8a16"
 metafile = true
 
 [[files]]
@@ -109,12 +109,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
-hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+hash = "7c89ecb61f0ecb57bea18d6f2b91da824283cf748f707c188182844f3b0489e2"
 metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "5c62cf6185d743842bb264bc2b30730bd3090134038a2bcc32b82218e79229f1"
+hash = "449b16842873efbc52b71786d6c7cab8b354b98058da0fbde4180a7726912119"
 metafile = true
 
 [[files]]
@@ -204,7 +204,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
 metafile = true
 
 [[files]]
@@ -229,7 +229,7 @@ metafile = true
 
 [[files]]
 file = "mods/gnetum.pw.toml"
-hash = "6bc3b96615f522db24a452d0f23681861890a967ee026819672ebbd02f5719e9"
+hash = "d5c9a2b56729455083eaa9a5619b2e527399d14a8319160fa6b6d842928dd279"
 metafile = true
 
 [[files]]
@@ -244,12 +244,12 @@ metafile = true
 
 [[files]]
 file = "mods/iceandfire-ce.pw.toml"
-hash = "e136211ea4341002ac04557d1b1d1f4f01d9bd0db8babf91f7c657db429a7cd4"
+hash = "cc03b03546362f43408634ea3e212b503f665d9ac18b87b64ac5452a1a1e089b"
 metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
@@ -289,7 +289,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
@@ -394,7 +394,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
+hash = "04d0324d14cf86460fe90d51037434396e2c9dd9625cf1b8385e91cc358c5db8"
 metafile = true
 
 [[files]]
@@ -459,12 +459,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "08bcdc7737c02a1cf772f81f07af81f2bf1c036272e93528a97185482b44b3bf"
+hash = "ed10b4130f778f7eac3672c3721bccdae662216dbccf8ce2515faadaeb37cb6b"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "04ae20d318f2dcffbff4b01044ba305d3dbdebd2f985ee296ddb6409d6edd140"
+hash = "35e6c13c90cd9fd313a4067ec88bc882621952a7e3497a796d4f70836859eda3"
 metafile = true
 
 [[files]]
@@ -479,7 +479,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+hash = "e9fbb4dbb90b8416ad00b285e9d96ffae2a431e32b9627238ee47786529a1ef9"
 metafile = true
 
 [[files]]
