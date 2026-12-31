@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CustomSkinLoader/CustomSkinLoader.json"
+hash = "e87923e64d4b39f74023a171d42c56bb183e45190b693bad90c9d8469de4b29e"
+
+[[files]]
 file = "config/quark-common.toml"
 hash = "3b38670c58c2e5a5d5fa2b74d10b7c0f43e51945cfa21277459a249374765d7e"
 
@@ -162,6 +166,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
+file = "mods/customskinloader.pw.toml"
+hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
 metafile = true
 
 [[files]]
