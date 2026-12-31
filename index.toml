@@ -14,8 +14,8 @@ hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
 
 [[files]]
-file = "mods/aces_spell_utils-1.3.0-1.21.1.jar"
-hash = "081675c28912707aa3bd7fc1a10195d65d51a37ca957371c535846e56f5b7dca"
+file = "mods/aces_spell_utils-1.2.7.5-1.21.1.jar"
+hash = "8fac6ed778cbb6a7f2ba8ef80e5ca7c8585dabffcdd73b9402457b75f317ff14"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
