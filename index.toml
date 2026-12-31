@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CustomSkinLoader/CustomSkinLoader.json"
-hash = "e87923e64d4b39f74023a171d42c56bb183e45190b693bad90c9d8469de4b29e"
+hash = "749fb66c32b446859c9fc8926138cadfcf1297ddedfb1f08e5e34f3ab3bbf24b"
 
 [[files]]
 file = "config/quark-common.toml"

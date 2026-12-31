@@ -16,6 +16,15 @@
       "elytra": "https://codeberg.org/ana_rchy/soulelle-skins/raw/branch/main/elytras/{USERNAME}.png"
     },
     {
+      "name": "repo",
+      "type": "Legacy",
+      "checkPNG": false,
+      "skin": "https://raw.githubusercontent.com/ana-rchy/soulelle-skins/refs/heads/main/skins/{USERNAME}.png",
+      "model": "auto",
+      "cape": "https://raw.githubusercontent.com/ana-rchy/soulelle-skins/refs/heads/main/capes/{USERNAME}.png",
+      "elytra": "https://raw.githubusercontent.com/ana-rchy/soulelle-skins/refs/heads/main/elytras/{USERNAME}.png"
+    },
+    {
       "name": "Mojang",
       "type": "MojangAPI",
       "apiRoot": "https://api.mojang.com/",
