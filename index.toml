@@ -426,16 +426,6 @@ hash = "86473f35a06d7af485175734700a3858e7ae138d7bb43ba1d4a8a74320ccfbe1"
 metafile = true
 
 [[files]]
-file = "mods/relics-mod.pw.toml"
-hash = "f7cd86e5def032c5c7d16f2e908dba4342793dd306c7b86a4ec854bce0747d5a"
-metafile = true
-
-[[files]]
-file = "mods/reliquified-artifacts.pw.toml"
-hash = "ec43f8771db8f39c8fda5def51c7d075ef6c7a2a4b17279267490f7eb5cb0255"
-metafile = true
-
-[[files]]
 file = "mods/rrls.pw.toml"
 hash = "624e7455a378da6bce5b9fdd97e27c4125472cdac0173c73a8406f2067ef07a9"
 metafile = true
