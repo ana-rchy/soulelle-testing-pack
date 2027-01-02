@@ -33,8 +33,8 @@ hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
 metafile = true
 
 [[files]]
-file = "mods/azurelib-neo-1.21.1-3.2.17.jar"
-hash = "24e71a2b09b7e5e52f6e21b89d03e5d5364341c09f6a52b798ffbbdf1ba721f2"
+file = "mods/azurelib-neo-1.21.1-3.2.15.jar"
+hash = "995c3721731b25856a6254843efcba26cfff1342ee8c218b914be4e0054a9480"
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
